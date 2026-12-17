@@ -3,7 +3,7 @@
 
 package:
   name: r-constructive
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 96ca909122fcc8452041bfe49a51aa4e9caeed1c9eb25c4a2c50f63d47dac93f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
